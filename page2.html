@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>For You, My Love</title>
+
+<!-- GOOGLE FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+<!-- Snell Roundhand is not free for web, so Parisienne is the closest elegant alternative -->
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Cormorant Garamond", serif;
+        background: #bddce1; /* Powder Blue Matte */
+        color: #333;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    h1 {
+        margin-top: 40px;
+        font-family: 'Parisienne', cursive;
+        font-size: 3rem;
+        color: #8a6f74;
+        text-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        animation: fadeIn 1.4s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .heart-button {
+        width: 75px;
+        height: 75px;
+        margin: 30px auto;
+        background: #fdf7f0;
+        border: 2px solid #adc9df;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        color: #7ddbee;
+        cursor: pointer;
+        transition: 0.3s ease;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .heart-button:hover {
+        transform: scale(1.1);
+    }
+
+    .letter {
+        width: 85%;
+        max-width: 720px;
+        margin: 40px auto 70px auto;
+        padding: 35px;
+        background: #fdf7f0; /* Warm cream */
+        border-radius: 20px;
+        border: 1px solid #e7dfd7;
+        box-shadow:
+            0 8px 25px rgba(0,0,0,0.12),
+            0 0 20px rgba(255,255,255,0.5);
+        font-size: 1.25rem;
+        text-align: left;
+        line-height: 1.8;
+
+        opacity: 0;
+        transform: translateY(30px);
+        transition: 0.6s ease;
+        display: none;
+    }
+
+    .letter.show {
+        display: block;
+        opacity: 1;
+        transform: translateY(0);
+    }
+</style>
+</head>
+
+<body>
+
+<h1>For You, My Love</h1>
+
+<div class="heart-button" onclick="showLetter()">💙</div>
+
+<div id="loveLetter" class="letter">
+Hey love… there’s something I really want to tell you today, not just because it’s your birthday, but because my heart has been sitting with this.
+
+I love you so much. More than I manage to show sometimes. You’re such a constant support in my life, such a safe place, and honestly… I’ve been realizing how often you’re there for everyone, your family, your friends, the people around you, and I’ve wanted so much to be that person for you. But I know I haven’t always managed to be. I’m sorry for the moments I fell short, especially when I got upset over my project. You didn’t deserve that, and I’m truly sorry.
+
+I want you to have a life where you can express everything, be angry when you're angry, laugh loud when you're happy, cry if you’re hurting, and know that I’ll be right there, holding you, steadying you, lifting you up. I want to be your comfort, your sunshine, because you’ve been that for me without even trying.
+
+I’m learning, I’m growing. And I promise you, I’m not going to be thoughtless or selfish anymore. I want to love you the way you deserve to be loved.
+
+Happy birthday, my love. My heart is with you today and always.
+</div>
+
+<script>
+function showLetter() {
+    const card = document.getElementById("loveLetter");
+    card.classList.add("show");
+    window.scrollTo({ top: card.offsetTop - 20, behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
